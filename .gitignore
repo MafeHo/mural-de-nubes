@@ -5,7 +5,10 @@ __pycache__/
 .env
 
 # Imagenes descargadas y pesos de modelos
-data/
+# Se suben las imagenes originales; lo demas de data/ se regenera
+data/*
+!data/originales/
+!data/no_nube/
 *.pt
 *.pth
 *.h5

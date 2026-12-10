@@ -25,7 +25,9 @@ Modelo de aprendizaje por transferencia que reconoce si una foto enviada al Mura
 | `nubes_transferencia.ipynb` | Experimento: entrenamiento, evaluación y resultados |
 | `resultados/` | Métricas y figuras generadas por el notebook |
 
-## Cómo obtener las imágenes
+## Imágenes
+
+Las originales ya vienen en `data/originales/` y `data/no_nube/`. Antes de ejecutar el notebook basta con `python scripts/preparar_datos.py`. Para volver a descargarlas desde la fuente:
 
 ```
 python scripts/descargar_fotos.py
@@ -33,7 +35,7 @@ python scripts/descargar_no_nubes.py
 python scripts/preparar_datos.py
 ```
 
-Quedan en `data/`, que no se sube al repositorio.
+Las imágenes preparadas (`data/preparadas/`) no se suben porque se regeneran. Las fotos del mural y las de terceros se comparten solo para el proyecto; la licencia de cada imagen "no nube" está en `listas/no_nube.csv`.
 
 ## Criterio de la clase "nube"
 
