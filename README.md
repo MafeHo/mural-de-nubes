@@ -21,12 +21,16 @@ Modelo de aprendizaje por transferencia que reconoce si una foto enviada al Mura
 | `scripts/` | Descarga de las imágenes de las dos clases |
 | `listas/no_nube.csv` | Fuente y licencia de cada imagen "no nube" |
 | `listas/excluidas.csv` | Imágenes descartadas en la revisión y su motivo |
+| `listas/particiones.csv` | Partición de cada imagen (entrenamiento, validación, prueba) |
+| `nubes_transferencia.ipynb` | Experimento: entrenamiento, evaluación y resultados |
+| `resultados/` | Métricas y figuras generadas por el notebook |
 
 ## Cómo obtener las imágenes
 
 ```
 python scripts/descargar_fotos.py
 python scripts/descargar_no_nubes.py
+python scripts/preparar_datos.py
 ```
 
 Quedan en `data/`, que no se sube al repositorio.
@@ -34,3 +38,14 @@ Quedan en `data/`, que no se sube al repositorio.
 ## Criterio de la clase "nube"
 
 Se ve cielo en buena parte de la imagen y las nubes son el motivo principal. La baja calidad no es motivo de rechazo.
+
+## Cómo ejecutar el experimento
+
+Con Python 3.14 y una tarjeta NVIDIA:
+
+```
+python -m venv .venv
+.venv\Scriptsctivate
+pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126
+jupyter notebook nubes_transferencia.ipynb
+```

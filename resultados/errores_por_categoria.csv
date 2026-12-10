@@ -1,0 +1,13 @@
+categoria,imagenes,fallos_A,fallos_B,error_A,error_B
+agua,1,0,0,0.0,0.0
+algodon,2,0,0,0.0,0.0
+cielo_despejado,2,0,0,0.0,0.0
+cielo_nocturno,2,0,0,0.0,0.0
+dibujo_de_nube,1,0,0,0.0,0.0
+espuma,1,0,0,0.0,0.0
+general,37,0,0,0.0,0.0
+humo,1,1,2,0.2,0.4
+mural,48,2,0,0.008333333333333333,0.0
+niebla,1,0,0,0.0,0.0
+nieve,1,0,0,0.0,0.0
+pared_blanca,2,0,0,0.0,0.0
