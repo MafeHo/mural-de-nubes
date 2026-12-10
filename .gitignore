@@ -1,0 +1,12 @@
+~$*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# Imagenes descargadas y pesos de modelos
+data/
+*.pt
+*.pth
+*.h5
+*.keras
