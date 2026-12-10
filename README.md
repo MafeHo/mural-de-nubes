@@ -18,3 +18,19 @@ Modelo de aprendizaje por transferencia que reconoce si una foto enviada al Mura
 | `Proyecto_final_2026-II.pdf` / `.md` | Enunciado del proyecto |
 | `Trabajo final Sistemas Inteligentes II.docx` | Informe (en construcción) |
 | `Observatorio de Nubes - Datos.xlsx` | Enlaces a las fotografías del mural |
+| `scripts/` | Descarga de las imágenes de las dos clases |
+| `listas/no_nube.csv` | Fuente y licencia de cada imagen "no nube" |
+| `listas/excluidas.csv` | Imágenes descartadas en la revisión y su motivo |
+
+## Cómo obtener las imágenes
+
+```
+python scripts/descargar_fotos.py
+python scripts/descargar_no_nubes.py
+```
+
+Quedan en `data/`, que no se sube al repositorio.
+
+## Criterio de la clase "nube"
+
+Se ve cielo en buena parte de la imagen y las nubes son el motivo principal. La baja calidad no es motivo de rechazo.
