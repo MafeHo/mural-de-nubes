@@ -45,7 +45,7 @@ Con Python 3.14 y una tarjeta NVIDIA:
 
 ```
 python -m venv .venv
-.venv\Scriptsctivate
+.venv\Scripts\activate
 pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126
 jupyter notebook nubes_transferencia.ipynb
 ```
