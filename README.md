@@ -16,7 +16,7 @@ Modelo de aprendizaje por transferencia que reconoce si una foto enviada al Mura
 | Archivo | Descripción |
 |---|---|
 | `Proyecto_final_2026-II.pdf` / `.md` | Enunciado del proyecto |
-| `Trabajo final Sistemas Inteligentes II.docx` | Informe (en construcción) |
+| `Trabajo final Sistemas Inteligentes II.docx` | Informe del proyecto |
 | `Observatorio de Nubes - Datos.xlsx` | Enlaces a las fotografías del mural |
 | `scripts/` | Descarga de las imágenes de las dos clases |
 | `listas/no_nube.csv` | Fuente y licencia de cada imagen "no nube" |
